@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AvatarStream</string>
+
+    <string name="status_initializing">Initializing…</string>
+    <string name="status_loading_tracker">Loading face tracker…</string>
+    <string name="status_ready">Ready — show your face to the camera</string>
+    <string name="status_permission_denied">Camera permission denied — avatar idle</string>
+    <string name="status_server_running">Live Stream Server running</string>
+    <string name="status_server_stopped">Live Stream Server stopped</string>
+    <string name="status_server_failed">Could not start server on port %1$d</string>
+
+    <string name="action_start_server">Start YouTube Stream Server</string>
+    <string name="action_stop_server">Stop Stream Server</string>
+
+    <string name="btn_copy_obs">Copy OBS Link</string>
+    <string name="btn_calibrate">Calibrate</string>
+    <string name="btn_mirror">Mirror</string>
+    <string name="btn_guide">YouTube Guide</string>
+
+    <string name="guide_title">YouTube Live Streaming Guide</string>
+    <string name="guide_content">1. Connect your PC and phone to the same Wi-Fi network.\n\n2. Open OBS Studio (or Streamlabs / vMix) on your PC.\n\n3. In OBS, click (+) in Sources -> Select \'Browser\'.\n\n4. Paste your OBS Link (%1$s) with width 1280 and height 720.\n\n5. If using Green Screen mode, add Chroma Key filter to make background transparent.\n\n6. In OBS Settings -> Stream -> Choose YouTube (RTMPS) -> Paste YouTube Stream Key -> Click Start Streaming!</string>
+</resources>
